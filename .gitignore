@@ -1,0 +1,6 @@
+db/
+voci/
+.venv/
+__pycache__/
+manuali/*.pdf
+.venv*/

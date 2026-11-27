@@ -1,0 +1,12 @@
+[
+  {"domanda": "Come resetto l'allarme OIL?", "pagina_pdf": 21, "risposta_attesa": "Sostituire l'olio della pompa del vuoto, poi tenere premuto il pulsante della pulizia pompa finché OIL non lampeggia."},
+  {"domanda": "Quali sono le cause dell'allarme ERR?", "pagina_pdf": 20, "risposta_attesa": "Molla a gas del coperchio danneggiata, elettrovalvola danneggiata, microinterruttore mal posizionato o danneggiato."},
+  {"domanda": "Ogni quanto si cambia l'olio della pompa del vuoto?", "pagina_pdf": 23, "risposta_attesa": "Ogni 500 ore di lavoro o almeno una volta ogni sei mesi."},
+  {"domanda": "Fino a che livello va riempito l'olio?", "pagina_pdf": 24, "risposta_attesa": "Tra 1/2 e 3/4 dell'indicatore di livello."},
+  {"domanda": "La macchina non si accende e il pannello è spento, cosa controllo?", "pagina_pdf": 18, "risposta_attesa": "Spina e alimentazione, fusibile del circuito principale, contatto dell'interruttore."},
+  {"domanda": "Il coperchio non si apre da solo, perché?", "pagina_pdf": 18, "risposta_attesa": "Molla pneumatica o di tensione guasta, oppure elettrovalvola guasta."},
+  {"domanda": "Ogni quanto si sostituiscono il nastro in Teflon e il filo riscaldante?", "pagina_pdf": 25, "risposta_attesa": "Almeno una volta ogni tre mesi."},
+  {"domanda": "Ogni quanto va sostituita la striscia di silicone?", "pagina_pdf": 26, "risposta_attesa": "Controllo settimanale, sostituzione almeno ogni sei mesi."},
+  {"domanda": "Per quante ore al giorno può lavorare la macchina?", "pagina_pdf": 22, "risposta_attesa": "Al massimo 6 ore al giorno."},
+  {"domanda": "La pompa si surriscalda, cosa faccio?", "pagina_pdf": 19, "risposta_attesa": "Pulire la pompa e l'aletta del radiatore del motore per migliorare la ventilazione."}
+]
